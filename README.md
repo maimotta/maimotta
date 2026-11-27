@@ -13,6 +13,7 @@ Hoje atuo na squad de **pagamentos** de um aplicativo com mais de 400 mil usuár
 | Projeto | O que mostra |
 |---|---|
 | [**playwright-e2e-api**](https://github.com/maimotta/playwright-e2e-api) | Playwright com E2E em 3 navegadores e API REST com autenticação, contrato e segurança. Relatório publicado no GitHub Pages |
+| [**cucumber-bdd-playwright**](https://github.com/maimotta/cucumber-bdd-playwright) | BDD com Cucumber e Gherkin em português: 22 cenários de login, busca, carrinho, checkout e API. Relatório publicado no GitHub Pages |
 | [**cypress-api**](https://github.com/maimotta/cypress-api) | Cypress: CRUD completo de uma API REST, com fixtures e cenários negativos |
 | [**qapro-cypressweb**](https://github.com/maimotta/qapro-cypressweb) | Cypress E2E com Page Objects: 25 cenários de login, cadastro e checkout |
 
