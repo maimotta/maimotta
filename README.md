@@ -2,7 +2,7 @@
 
 **Analista de Qualidade de Software** com mais de 9 anos de experiência em testes de aplicações Web, Mobile, APIs e ERP. Sou de Criciúma/SC.
 
-Hoje atuo na squad de **pagamentos** de um aplicativo com mais de 400 mil usuários, validando fluxos transacionais, integrações com gateways de **cartão e Pix** e regras de negócio críticas. Lá contribuí para **reduzir em 80% os bugs em produção** levando a qualidade para o início do ciclo, com *shift-left testing*.
+Hoje atuo na squad de **pagamentos** de um aplicativo com mais de 400 mil usuários, validando fluxos transacionais, integrações com gateways de **cartão, Pix e carteiras digitais (Google Pay, Apple Pay e NuPay)** e regras de negócio críticas. Lá contribuí para **reduzir em 80% os bugs em produção** levando a qualidade para o início do ciclo, com *shift-left testing*.
 
 - 🎓 Bacharela em Ciência da Computação e pós-graduada em Qualidade de Software
 - 🤖 Estudando **IA aplicada a testes**: geração de cenários, automação e análise de defeitos
